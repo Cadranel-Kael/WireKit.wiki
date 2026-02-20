@@ -40,7 +40,7 @@ The Accordion component is a user interface pattern that allows content to be co
 
 The Accordion component supports transitions for a smoother user experience.
 
-```
+```html
 <wire:accordion.group transition>
     <wire:accordion>
         <h3>
@@ -78,7 +78,7 @@ The Accordion component supports transitions for a smoother user experience.
 
 You can enforce the Accordion to only allow one item to be open at a time by using the prop `exclusive`
 
-```
+```html
 <wire:accordion.group exclusive>
     <wire:accordion>
         <h3>
